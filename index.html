@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Amur-Auto — автошкола в Алматы с 2008 года</title>
+<meta name="description" content="Автошкола Amur-Auto в Алматы: теория офлайн и по Zoom, практика на собственном автодроме «Виражи», 6 филиалов, группы на русском и казахском.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5.0.18/800.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5.0.18/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.18/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.18/600.css">
+<style>
+:root{
+  --asphalt:#14161a;
+  --asphalt-2:#1c1f25;
+  --asphalt-3:#262a32;
+  --line:#2f343d;
+  --sign:#ffc20e;
+  --sign-deep:#e0a800;
+  --red:#ff4b3e;
+  --green:#22c55e;
+  --paper:#f6f4ee;
+  --ink:#14161a;
+  --muted:#9aa1ad;
+  --radius:18px;
+  --display:"Montserrat",system-ui,sans-serif;
+  --body:"Inter",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--asphalt);color:#eef0f3;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img,canvas{display:block}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:1.08;letter-spacing:-.02em}
+h2{font-size:clamp(28px,4vw,46px)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:700 12px/1 var(--display);letter-spacing:.16em;text-transform:uppercase;color:var(--sign)}
+.eyebrow::before{content:"";width:28px;height:3px;background:repeating-linear-gradient(90deg,var(--sign) 0 8px,transparent 8px 12px)}
+
+/* ---------- header ---------- */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,box-shadow .3s}
+header.scrolled{background:rgba(20,22,26,.88);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;font:800 20px/1 var(--display);letter-spacing:.02em}
+.logo .lights{display:flex;flex-direction:column;gap:3px;background:#0b0c0e;padding:5px 6px;border-radius:7px;border:1px solid var(--line)}
+.logo .lights i{width:8px;height:8px;border-radius:50%;background:#333}
+.logo .lights i:nth-child(1){background:var(--red);box-shadow:0 0 8px var(--red)}
+.logo .lights i:nth-child(2){background:var(--sign)}
+.logo .lights i:nth-child(3){background:var(--green)}
+.logo b{color:var(--sign)}
+.menu{display:flex;gap:28px;font-size:14px;color:#c9ced6}
+.menu a{position:relative;padding:6px 0}
+.menu a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--sign);transition:right .25s}
+.menu a:hover{color:#fff}.menu a:hover::after{right:0}
+.nav-right{display:flex;align-items:center;gap:12px}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--asphalt-2)}
+.lang button{border:0;background:transparent;color:#aeb4be;font:700 12px/1 var(--display);padding:8px 11px;border-radius:999px;cursor:pointer}
+.lang button.on{background:var(--sign);color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;cursor:pointer;font:700 15px/1 var(--display);padding:16px 24px;border-radius:999px;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-sign{background:var(--sign);color:var(--ink);box-shadow:0 10px 30px -10px rgba(255,194,14,.6)}
+.btn-sign:hover{transform:translateY(-2px);box-shadow:0 16px 36px -10px rgba(255,194,14,.75)}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid #444a55}
+.btn-ghost:hover{border-color:var(--sign);color:var(--sign)}
+.btn-sm{padding:11px 16px;font-size:13px}
+.burger{display:none;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:var(--asphalt-2);color:#fff;font-size:18px;cursor:pointer}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:110px 0 60px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(60% 60% at 75% 45%,rgba(255,194,14,.10),transparent 70%),
+  radial-gradient(40% 40% at 10% 90%,rgba(34,197,94,.06),transparent 70%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:30px;align-items:center;position:relative}
+.hero h1{font-size:clamp(38px,5.6vw,72px);margin:18px 0 22px}
+.hero h1 em{font-style:normal;color:var(--sign);position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.04em;height:.12em;background:repeating-linear-gradient(90deg,var(--sign) 0 18px,transparent 18px 28px);opacity:.55}
+.hero p.lead{font-size:clamp(16px,1.5vw,19px);color:#bfc5ce;max-width:560px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin:34px 0 30px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:#d6dae0;background:var(--asphalt-2);border:1px solid var(--line);padding:9px 14px;border-radius:999px}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--green)}
+.scene-box{position:relative;aspect-ratio:1/1;max-height:620px;width:100%}
+#scene{width:100%;height:100%}
+.scene-fallback{position:absolute;inset:0;display:none;place-items:center;border-radius:var(--radius);background:var(--asphalt-2);border:1px solid var(--line);font:800 120px/1 var(--display);color:var(--sign)}
+.scene-tag{position:absolute;left:6%;bottom:8%;background:rgba(20,22,26,.85);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:13px;color:#c9ced6;max-width:260px}
+.scene-tag b{display:block;font:800 15px/1.2 var(--display);color:#fff;margin-bottom:3px}
+.scene-light{position:absolute;right:7%;top:8%;display:flex;align-items:center;gap:10px;background:rgba(20,22,26,.85);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font:700 12px/1 var(--display);letter-spacing:.08em;text-transform:uppercase}
+.scene-light i{width:10px;height:10px;border-radius:50%;background:var(--green);box-shadow:0 0 10px currentColor;transition:background .3s}
+
+/* ---------- ticker ---------- */
+.ticker{background:var(--sign);color:var(--ink);overflow:hidden;white-space:nowrap;font:800 15px/1 var(--display);padding:16px 0;border-block:3px solid #0b0c0e}
+.ticker-track{display:inline-flex;gap:46px;animation:tick 38s linear infinite;padding-left:46px}
+.ticker span{display:inline-flex;align-items:center;gap:46px}
+.ticker span::after{content:"";width:12px;height:12px;background:var(--ink);transform:rotate(45deg)}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+section{padding:110px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:48px;flex-wrap:wrap}
+.head p{color:var(--muted);max-width:430px}
+
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{background:var(--asphalt-2);border:1px solid var(--line);border-radius:var(--radius);padding:28px 26px;position:relative;overflow:hidden}
+.stat .n{font:800 clamp(40px,5vw,60px)/1 var(--display);color:#fff}
+.stat .n sup{font-size:.4em;color:var(--sign);margin-left:4px;vertical-align:top}
+.stat .l{color:var(--muted);margin-top:10px;font-size:14px}
+.stat::after{content:"";position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;border:12px solid rgba(255,194,14,.08)}
+
+/* ---------- features ---------- */
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.feat{display:flex;gap:16px;align-items:flex-start;padding:22px;border-radius:var(--radius);border:1px dashed #3a404a}
+.feat .ic{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(255,194,14,.12);color:var(--sign)}
+.feat h3{font-size:16px;margin-bottom:4px}
+.feat p{color:var(--muted);font-size:14px}
+
+/* ---------- pricing ---------- */
+.pricing{background:var(--paper);color:var(--ink)}
+.pricing .head p{color:#5d636e}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.plan{position:relative;border-radius:26px;padding:36px;background:#fff;border:1.5px solid #e2dfd6;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.plan:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(20,22,26,.35)}
+.plan.dark{background:var(--asphalt);color:#fff;border-color:var(--asphalt)}
+.plan .tag{display:inline-block;font:700 11px/1 var(--display);letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border-radius:999px;background:#efece4;color:#5d636e}
+.plan.dark .tag{background:var(--sign);color:var(--ink)}
+.plan h3{font-size:30px;margin:18px 0 6px}
+.plan .price{font:800 clamp(40px,4.6vw,56px)/1 var(--display);margin:18px 0 4px}
+.plan .price small{font-size:.42em;font-weight:700;opacity:.6}
+.plan ul{list-style:none;margin:24px 0 30px;display:grid;gap:12px}
+.plan li{display:flex;gap:12px;font-size:15px}
+.plan li::before{content:"";flex:none;width:20px;height:20px;margin-top:2px;border-radius:50%;background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat}
+.plan .road{position:absolute;right:-60px;bottom:-60px;width:220px;height:220px;border-radius:50%;border:26px solid rgba(255,194,14,.12)}
+.plan.dark .btn-ghost{border-color:#555}
+.price-note{margin-top:22px;display:flex;flex-wrap:wrap;gap:12px}
+.price-note div{display:flex;align-items:center;gap:10px;background:#fff;border:1.5px solid #e2dfd6;border-radius:14px;padding:14px 18px;font-size:14px}
+.price-note b{font-family:var(--display)}
+
+/* ---------- path ---------- */
+.path{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-top:40px}
+.path-road{position:absolute;left:4%;right:4%;top:62px;height:10px;border-radius:10px;background:var(--asphalt-3);overflow:hidden}
+.path-road::before{content:"";position:absolute;inset:4px 0;background:repeating-linear-gradient(90deg,var(--sign) 0 22px,transparent 22px 40px);transform:scaleX(var(--p,0));transform-origin:left;transition:transform 1.8s cubic-bezier(.6,.1,.2,1)}
+.path.go .path-road::before{--p:1}
+.step{position:relative;z-index:1}
+.step .dot{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font:800 20px/1 var(--display);background:var(--asphalt);border:3px solid var(--line);color:#6b7280;transition:all .5s}
+.path.go .step .dot{border-color:var(--sign);color:var(--sign);background:#1f1a08}
+.path.go .step:nth-child(2) .dot{transition-delay:.2s}
+.path.go .step:nth-child(3) .dot{transition-delay:.6s}
+.path.go .step:nth-child(4) .dot{transition-delay:1s}
+.path.go .step:nth-child(5) .dot{transition-delay:1.4s;border-color:var(--green);color:var(--green);background:#0b2013}
+.step h3{font-size:19px;margin:22px 0 8px}
+.step p{color:var(--muted);font-size:14px}
+
+/* ---------- schedule ---------- */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.tab{border:1px solid var(--line);background:var(--asphalt-2);color:#c9ced6;font:700 14px/1 var(--display);padding:13px 18px;border-radius:999px;cursor:pointer;transition:all .2s}
+.tab.on{background:var(--sign);border-color:var(--sign);color:var(--ink)}
+.sched{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.slot{background:var(--asphalt-2);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;gap:14px;animation:rise .45s both}
+.slot h3{font-size:17px}
+.slot .meta{display:flex;flex-wrap:wrap;gap:8px}
+.slot .meta span{font-size:13px;background:var(--asphalt-3);border-radius:10px;padding:7px 10px;color:#d6dae0}
+.slot .days{display:flex;gap:6px}
+.slot .days i{font-style:normal;font:700 11px/1 var(--display);width:30px;height:30px;border-radius:8px;display:grid;place-items:center;background:#111317;color:#555c68;text-transform:uppercase}
+.slot .days i.on{background:var(--sign);color:var(--ink)}
+.slot .start{font-size:13px;color:var(--muted);border-top:1px dashed var(--line);padding-top:12px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.slot .start a{color:var(--sign);font-weight:600}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+
+/* ---------- branches ---------- */
+.branches{display:grid;grid-template-columns:1.1fr 1fr;gap:22px;align-items:start}
+.blist{display:grid;gap:10px}
+.br{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 20px;border-radius:16px;background:var(--asphalt-2);border:1px solid var(--line);transition:border-color .2s,transform .2s}
+.br:hover{border-color:var(--sign);transform:translateX(4px)}
+.br b{font-family:var(--display);font-size:16px;display:block}
+.br small{color:var(--muted)}
+.br .go{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--asphalt-3);color:var(--sign)}
+.autodrom{border-radius:26px;padding:32px;background:
+  repeating-linear-gradient(135deg,rgba(255,194,14,.07) 0 14px,transparent 14px 28px),var(--asphalt-2);border:1px solid var(--line);position:sticky;top:96px}
+.autodrom h3{font-size:26px;margin:14px 0 10px}
+.autodrom p{color:#c9ced6}
+.autodrom .fee{margin-top:22px;display:flex;align-items:center;gap:14px;background:#111317;border-radius:14px;padding:16px}
+.autodrom .fee b{font:800 26px/1 var(--display);color:var(--sign);white-space:nowrap}
+.refresh{margin-top:16px;border-radius:26px;padding:28px;background:var(--sign);color:var(--ink)}
+.refresh h3{font-size:22px;margin-bottom:12px}
+.refresh ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.refresh li{background:rgba(20,22,26,.1);border-radius:999px;padding:8px 12px;font-size:13px;font-weight:600}
+
+/* ---------- booking ---------- */
+.book{background:linear-gradient(180deg,var(--asphalt) 0,#0d0e11 100%)}
+.book-card{display:grid;grid-template-columns:1fr 1.1fr;gap:0;border-radius:30px;overflow:hidden;border:1px solid var(--line)}
+.book-info{padding:44px;background:var(--sign);color:var(--ink);position:relative;overflow:hidden}
+.book-info h2{font-size:clamp(28px,3.4vw,40px)}
+.book-info p{margin-top:14px;font-size:16px}
+.book-info .sale{display:inline-flex;margin-top:26px;font:800 64px/1 var(--display)}
+.book-info .phone{display:block;margin-top:30px;font:800 26px/1 var(--display)}
+.book-info .phone small{display:block;font:600 12px/1.6 var(--body);letter-spacing:.1em;text-transform:uppercase;opacity:.65}
+.book-info::after{content:"";position:absolute;right:-80px;bottom:-80px;width:260px;height:260px;border-radius:50%;border:30px solid rgba(20,22,26,.08)}
+form{padding:44px;background:var(--asphalt-2);display:grid;gap:14px}
+label{display:grid;gap:7px;font-size:13px;color:#aeb4be;font-weight:600}
+input,select{font:16px var(--body);color:#fff;background:#111317;border:1.5px solid var(--line);border-radius:12px;padding:14px 16px;outline:none;transition:border-color .2s;width:100%}
+input:focus,select:focus{border-color:var(--sign)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-note{font-size:12px;color:#7a818d}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:10px;max-width:860px}
+details{background:var(--asphalt-2);border:1px solid var(--line);border-radius:16px;padding:0 22px;transition:border-color .2s}
+details[open]{border-color:#4a505b}
+summary{list-style:none;cursor:pointer;padding:20px 0;font:700 17px/1.3 var(--display);display:flex;justify-content:space-between;gap:20px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--asphalt-3);color:var(--sign);font-size:20px;transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 20px;color:#bfc5ce}
+
+footer{border-top:1px solid var(--line);padding:40px 0 90px;color:var(--muted);font-size:14px}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+
+.demo-badge{position:fixed;left:16px;bottom:16px;z-index:60;font:700 11px/1 var(--display);letter-spacing:.08em;text-transform:uppercase;background:#0b0c0e;color:#aeb4be;border:1px solid var(--line);padding:9px 12px;border-radius:999px}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(37,211,102,.6);transition:transform .2s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:ping 2.2s infinite}
+@keyframes ping{from{transform:scale(1);opacity:.7}to{transform:scale(1.6);opacity:0}}
+
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:980px){
+  .menu{display:none}
+  .menu.open{display:flex;position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;background:var(--asphalt);border-bottom:1px solid var(--line);padding:8px 4vw 18px}
+  .menu.open a{padding:14px 0;border-bottom:1px solid var(--line)}
+  .burger{display:block}
+  .nav-right .btn{display:none}
+  .hero-grid,.branches,.book-card,.plans{grid-template-columns:1fr}
+  .scene-box{max-height:440px}
+  .stats{grid-template-columns:1fr 1fr}
+  .features{grid-template-columns:1fr}
+  .path{grid-template-columns:1fr 1fr;row-gap:36px}
+  .path-road{display:none}
+  .autodrom{position:static}
+}
+@media (max-width:560px){
+  section{padding:80px 0}
+  .row2{grid-template-columns:1fr}
+  .path{grid-template-columns:1fr}
+  form,.book-info,.plan{padding:28px}
+  .hero{padding-top:96px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap nav">
+    <a href="#" class="logo" aria-label="Amur-Auto">
+      <span class="lights"><i></i><i></i><i></i></span>
+      <span>AMUR<b>·</b>AUTO</span>
+    </a>
+    <nav class="menu" id="menu">
+      <a href="#prices" data-i18n="nav_prices">Цены</a>
+      <a href="#path" data-i18n="nav_path">Как проходит обучение</a>
+      <a href="#schedule" data-i18n="nav_schedule">Расписание</a>
+      <a href="#branches" data-i18n="nav_branches">Филиалы</a>
+      <a href="#faq" data-i18n="nav_faq">Вопросы</a>
+    </nav>
+    <div class="nav-right">
+      <div class="lang" role="group" aria-label="Язык">
+        <button data-lang="ru" class="on">RU</button>
+        <button data-lang="kz">KZ</button>
+      </div>
+      <a href="tel:+77776667096" class="btn btn-sign btn-sm">8 777 666 70 96</a>
+      <button class="burger" id="burger" aria-label="Меню">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow" data-i18n="hero_eyebrow">Автошкола в Алматы · с 2008 года</span>
+      <h1 data-i18n-html="hero_title">Права за <em>2,5 месяца</em> — спокойно и без стресса</h1>
+      <p class="lead" data-i18n="hero_lead">Теория в классе или по Zoom, практика на собственном автодроме «Виражи». Шесть филиалов по городу, группы на русском и казахском языке.</p>
+      <div class="hero-cta">
+        <a href="#book" class="btn btn-sign" data-i18n="cta_book">Записаться со скидкой 10%</a>
+        <a href="#prices" class="btn btn-ghost" data-i18n="cta_prices">Смотреть цены</a>
+      </div>
+      <div class="chips">
+        <span class="chip"><i></i><span data-i18n="chip1">Утро, вечер и выходные</span></span>
+        <span class="chip"><i></i><span data-i18n="chip2">Онлайн-теория по Zoom</span></span>
+        <span class="chip"><i></i><span data-i18n="chip3">Экзамен в СпецЦОНе по новой программе</span></span>
+      </div>
+    </div>
+    <div class="scene-box">
+      <canvas id="scene" aria-label="3D-автодром"></canvas>
+      <div class="scene-fallback">A</div>
+      <div class="scene-light"><i id="lightDot"></i><span id="lightText">GO</span></div>
+      <div class="scene-tag"><b data-i18n="scene_title">Автодром «Виражи»</b><span data-i18n="scene_text">Аксай-1А, 14/1 — пересечение Толе би и Момышулы</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track" id="ticker"></div>
+</div>
+
+<!-- STATS -->
+<section>
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat reveal"><div class="n"><span data-count="18">0</span><sup>+</sup></div><div class="l" data-i18n="st1">лет обучаем водителей</div></div>
+      <div class="stat reveal"><div class="n"><span data-count="6">0</span></div><div class="l" data-i18n="st2">филиалов в Алматы</div></div>
+      <div class="stat reveal"><div class="n"><span data-count="15">0</span></div><div class="l" data-i18n="st3">учебных автомобилей разных марок</div></div>
+      <div class="stat reveal"><div class="n">2,5</div><div class="l" data-i18n="st4">месяца — полный курс обучения</div></div>
+    </div>
+    <div class="features">
+      <div class="feat reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17h18M5 17l2-6h10l2 6M7 11l1.5-4h7L17 11"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg></div><div><h3 data-i18n="f1t">Собственный автодром</h3><p data-i18n="f1p">Первые занятия — на закрытой площадке, без городского трафика.</p></div></div>
+      <div class="feat reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><div><h3 data-i18n="f2t">Автотренажёрный класс</h3><p data-i18n="f2p">Отрабатываете действия до того, как сесть за руль.</p></div></div>
+      <div class="feat reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/></svg></div><div><h3 data-i18n="f3t">Теория по Zoom</h3><p data-i18n="f3p">Можно учиться дистанционно и приезжать только на практику.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="prices">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><span class="eyebrow" style="color:#b68a00" data-i18n="pr_eyebrow">Цены</span><h2 data-i18n="pr_title" style="margin-top:14px">Два понятных пакета</h2></div>
+      <p data-i18n="pr_lead">В оба пакета входит полный теоретический курс. Разница — в количестве и формате практики.</p>
+    </div>
+    <div class="plans">
+      <div class="plan reveal">
+        <span class="tag" data-i18n="p1tag">Автодром</span>
+        <h3>«Стандарт»</h3>
+        <div class="price">120 000 <small>₸</small></div>
+        <ul>
+          <li data-i18n="p1a">Полный курс теории</li>
+          <li data-i18n="p1b">5 практических занятий по 1,5 часа на автодроме</li>
+          <li data-i18n="p1c">Подготовка к экзамену в СпецЦОНе</li>
+        </ul>
+        <a href="#book" class="btn btn-ghost" style="color:var(--ink);border-color:#cfcabd" data-plan="Стандарт" data-i18n="choose">Выбрать пакет</a>
+        <div class="road"></div>
+      </div>
+      <div class="plan dark reveal">
+        <span class="tag" data-i18n="p2tag">Автодром + город</span>
+        <h3>«Стандарт +»</h3>
+        <div class="price">160 000 <small>₸</small></div>
+        <ul>
+          <li data-i18n="p1a">Полный курс теории</li>
+          <li data-i18n="p2b">5 занятий по 90 минут на автодроме</li>
+          <li data-i18n="p2c">5 занятий по 60 минут в городе</li>
+          <li data-i18n="p1c">Подготовка к экзамену в СпецЦОНе</li>
+        </ul>
+        <a href="#book" class="btn btn-sign" data-plan="Стандарт +" data-i18n="choose">Выбрать пакет</a>
+        <div class="road"></div>
+      </div>
+    </div>
+    <div class="price-note reveal">
+      <div>🎁 <span data-i18n-html="note1"><b>−10%</b> при записи через сайт</span></div>
+      <div>🚧 <span data-i18n-html="note2">Въезд на автодром оплачивается отдельно — <b>2 000 ₸</b></span></div>
+      <div>⏱ <span data-i18n-html="note3">Полный курс — <b>2,5 месяца</b></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PATH -->
+<section id="path">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><span class="eyebrow" data-i18n="pa_eyebrow">Как проходит обучение</span><h2 data-i18n="pa_title" style="margin-top:14px">Четыре шага до прав</h2></div>
+      <p data-i18n="pa_lead">Вы всегда знаете, на каком этапе находитесь и что будет дальше.</p>
+    </div>
+    <div class="path" id="pathEl">
+      <div class="path-road"></div>
+      <div class="step"><div class="dot">1</div><h3 data-i18n="s1t">Заявка</h3><p data-i18n="s1p">Оставляете заявку или звоните в единый call-центр — подбираем филиал, язык и время.</p></div>
+      <div class="step"><div class="dot">2</div><h3 data-i18n="s2t">Теория</h3><p data-i18n="s2p">Утром, вечером, в выходные или онлайн через Zoom — как вам удобно.</p></div>
+      <div class="step"><div class="dot">3</div><h3 data-i18n="s3t">Практика</h3><p data-i18n="s3p">После теории — вождение на автодроме «Виражи», в пакете «Стандарт +» ещё и в городе.</p></div>
+      <div class="step"><div class="dot">✓</div><h3 data-i18n="s4t">Экзамен</h3><p data-i18n="s4p">Сдаёте экзамены в СпецЦОНе по новой программе и получаете права.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SCHEDULE -->
+<section id="schedule" style="background:#101215">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><span class="eyebrow" data-i18n="sc_eyebrow">Расписание групп</span><h2 data-i18n="sc_title" style="margin-top:14px">Выберите удобное время</h2></div>
+      <p data-i18n="sc_lead">Даты ближайшего старта в каждом филиале уточняйте в call-центре — подскажем ближайшую группу.</p>
+    </div>
+    <div class="tabs reveal" id="tabs">
+      <button class="tab on" data-tab="ru" data-i18n="t_ru">Группы на русском</button>
+      <button class="tab" data-tab="kz" data-i18n="t_kz">Группы на казахском</button>
+      <button class="tab" data-tab="we" data-i18n="t_we">Группы выходного дня</button>
+      <button class="tab" data-tab="on" data-i18n="t_on">Онлайн</button>
+    </div>
+    <div class="sched" id="sched"></div>
+  </div>
+</section>
+
+<!-- BRANCHES -->
+<section id="branches">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><span class="eyebrow" data-i18n="br_eyebrow">Филиалы</span><h2 data-i18n="br_title" style="margin-top:14px">Шесть адресов по городу</h2></div>
+      <p data-i18n="br_lead">Учитесь рядом с домом или работой. Нажмите на адрес, чтобы открыть его на карте.</p>
+    </div>
+    <div class="branches">
+      <div class="blist" id="blist"></div>
+      <div>
+        <div class="autodrom reveal">
+          <span class="eyebrow" data-i18n="ad_eyebrow">Практика</span>
+          <h3 data-i18n="scene_title">Автодром «Виражи»</h3>
+          <p data-i18n="ad_text">Учебный автодром в мкр. Аксай-1А, 14/1, на пересечении улиц Толе би и Момышулы. Здесь проходят практические занятия после теоретического курса.</p>
+          <div class="fee"><b>2 000 ₸</b><span data-i18n="ad_fee">въезд на автодром, оплачивается отдельно</span></div>
+        </div>
+        <div class="refresh reveal">
+          <h3 data-i18n="rf_title">Права есть, а навыка нет?</h3>
+          <p style="margin-bottom:14px" data-i18n="rf_text">Практическое вождение для тех, кто давно не садился за руль:</p>
+          <ul>
+            <li data-i18n="rf1">интенсивное городское движение</li>
+            <li data-i18n="rf2">парковка</li>
+            <li data-i18n="rf3">движение задним ходом</li>
+            <li data-i18n="rf4">заезд в гараж</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="book" id="book">
+  <div class="wrap">
+    <div class="book-card reveal">
+      <div class="book-info">
+        <h2 data-i18n="bk_title">Запишитесь сейчас</h2>
+        <p data-i18n="bk_text">Заполните форму — она откроет WhatsApp с готовым сообщением. Отправьте его, и мы подберём ближайшую группу.</p>
+        <div class="sale">−10%</div>
+        <a class="phone" href="tel:+77776667096"><small data-i18n="bk_call">Единый call-центр</small>8 777 666 70 96</a>
+      </div>
+      <form id="bookForm" novalidate>
+        <div class="row2">
+          <label><span data-i18n="fm_name">Имя</span><input name="name" autocomplete="given-name" required></label>
+          <label><span data-i18n="fm_phone">Телефон</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 7__ ___ __ __" required></label>
+        </div>
+        <label><span data-i18n="fm_branch">Филиал</span><select name="branch" id="fBranch"></select></label>
+        <div class="row2">
+          <label><span data-i18n="fm_plan">Пакет</span>
+            <select name="plan" id="fPlan">
+              <option value="Стандарт">«Стандарт» — 120 000 ₸</option>
+              <option value="Стандарт +">«Стандарт +» — 160 000 ₸</option>
+              <option value="refresh" data-i18n="fm_refresh">Для водителей с правами</option>
+            </select>
+          </label>
+          <label><span data-i18n="fm_lang">Язык обучения</span>
+            <select name="lang" id="fLang">
+              <option value="ru" data-i18n="fm_ru">Русский</option>
+              <option value="kz" data-i18n="fm_kz">Казахский</option>
+            </select>
+          </label>
+        </div>
+        <button class="btn btn-sign" type="submit" style="margin-top:6px"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.3-.4.7-1.2.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.8 12 12 0 004.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 001.8-1.3 2.3 2.3 0 00.2-1.3c-.1-.1-.2-.2-.5-.3z"/></svg><span data-i18n="fm_send">Отправить в WhatsApp</span></button>
+        <p class="form-note" data-i18n="fm_note">Данные не сохраняются на сайте — сообщение уходит напрямую в WhatsApp автошколы.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><span class="eyebrow" data-i18n="fq_eyebrow">Вопросы</span><h2 data-i18n="fq_title" style="margin-top:14px">Коротко о главном</h2></div>
+    </div>
+    <div class="faq">
+      <details class="reveal"><summary data-i18n="q1">Сколько длится обучение?</summary><p data-i18n="a1">Полный курс занимает 2,5 месяца: сначала теория, затем практические занятия.</p></details>
+      <details class="reveal"><summary data-i18n="q2">Можно ли изучать теорию онлайн?</summary><p data-i18n="a2">Да. Теорию ПДД можно проходить дистанционно через Zoom, а на практику приезжать на автодром.</p></details>
+      <details class="reveal"><summary data-i18n="q3">Есть ли группы на казахском языке?</summary><p data-i18n="a3">Да, казахские группы набираются в филиалах на Аксай-1, Толе би 214А и Геологов 2/3.</p></details>
+      <details class="reveal"><summary data-i18n="q4">Где проходят практические занятия?</summary><p data-i18n="a4">На учебном автодроме «Виражи» в мкр. Аксай-1А, 14/1 (Толе би / Момышулы). В пакете «Стандарт +» половина занятий проходит в городе.</p></details>
+      <details class="reveal"><summary data-i18n="q5">Что не входит в стоимость пакета?</summary><p data-i18n="a5">Въезд на автодром оплачивается отдельно — 2 000 ₸.</p></details>
+      <details class="reveal"><summary data-i18n="q6">У меня уже есть права, но я боюсь ездить. Поможете?</summary><p data-i18n="a6">Да, есть практическое вождение для тех, кто утратил навыки: город, парковка, задний ход, заезд в гараж.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a href="#" class="logo"><span class="lights"><i></i><i></i><i></i></span><span>AMUR<b>·</b>AUTO</span></a>
+    <div>© 2008–2026 ИП AmurAuto · <a href="tel:+77776667096" style="color:#fff">8 777 666 70 96</a></div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/77776667096" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.3-.4.7-1.2.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.8 12 12 0 004.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 001.8-1.3 2.3 2.3 0 00.2-1.3c-.1-.1-.2-.2-.5-.3z"/></svg>
+</a>
+<div class="demo-badge" data-i18n="demo">Демо-концепт нового сайта</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+/* ================= DATA ================= */
+const WA = "77776667096";
+const BRANCHES = [
+  {id:"aksai",  ru:"Аксай-1, д. 15Б", kz:"Ақсай-1, 15Б үй", hint_ru:"Толе би — Саина", hint_kz:"Төле би — Саина", q:"Аксай-1 15Б Алматы"},
+  {id:"geo",    ru:"Геологов, 2/3", kz:"Геологтар к-сі, 2/3", hint_ru:"Камаз центр", hint_kz:"Камаз орталығы", q:"Геологов 2/3 Алматы"},
+  {id:"m4",     ru:"мкр. 4, д. 2Б", kz:"4 ш/а, 2Б үй", hint_ru:"Абая — Алтынсарина", hint_kz:"Абай — Алтынсарин", q:"4 микрорайон 2Б Алматы"},
+  {id:"tole",   ru:"Толе би, 214А", kz:"Төле би, 214А", hint_ru:"угол Розыбакиева", hint_kz:"Розыбакиев бұрышы", q:"Толе би 214А Алматы"},
+  {id:"zharok", ru:"Жарокова, 322А", kz:"Жароков к-сі, 322А", hint_ru:"угол Аль-Фараби", hint_kz:"Әл-Фараби бұрышы", q:"Жарокова 322А Алматы"},
+  {id:"akan",   ru:"Акан Серы", kz:"Ақан сері к-сі", hint_ru:"адрес уточняйте по телефону", hint_kz:"мекенжайды телефонмен нақтылаңыз", q:"Акан Серы автошкола Амур-Авто Алматы"}
+];
+// days: 0=пн … 6=вс
+const SCHED = {
+  ru:[
+    {b:"aksai", days:[1,3,5], t:["9:00–11:00","19:00–21:00"]},
+    {b:"geo",   days:[0,2,4], t:["10:00–12:00","19:00–21:00"]},
+    {b:"m4",    days:[0,2,4], t:["10:00–12:00","19:00–21:00"]},
+    {b:"tole",  days:[0,2,4], t:["9:00–11:00","19:00–21:00"]},
+    {b:"zharok",days:[1,3,5], t:["9:00–11:00","19:00–21:00"]},
+    {b:"akan",  days:[1,3,5], t:["9:00–11:00","18:30–20:30"]}
+  ],
+  kz:[
+    {b:"aksai", days:[0,2,4], t:["19:00–21:00"]},
+    {b:"tole",  days:[0,2,4], t:[]},
+    {b:"geo",   days:[0,2,4], t:["8:00–10:00","17:00–19:00"]}
+  ],
+  we:[
+    {b:"tole",  days:[5,6], t:["12:00–15:00"]},
+    {b:"zharok",days:[5,6], t:[]}
+  ],
+  on:[
+    {b:"zoom",  days:[0,2,4], t:["9:00–11:00","19:00–21:00"]}
+  ]
+};
+const DAYS = {ru:["пн","вт","ср","чт","пт","сб","вс"], kz:["дс","сс","ср","бс","жм","сб","жс"]};
+
+const T = {
+ru:{
+ nav_prices:"Цены",nav_path:"Как проходит обучение",nav_schedule:"Расписание",nav_branches:"Филиалы",nav_faq:"Вопросы",
+ hero_eyebrow:"Автошкола в Алматы · с 2008 года",
+ hero_title:"Права за <em>2,5 месяца</em> — спокойно и без стресса",
+ hero_lead:"Теория в классе или по Zoom, практика на собственном автодроме «Виражи». Шесть филиалов по городу, группы на русском и казахском языке.",
+ cta_book:"Записаться со скидкой 10%",cta_prices:"Смотреть цены",
+ chip1:"Утро, вечер и выходные",chip2:"Онлайн-теория по Zoom",chip3:"Экзамен в СпецЦОНе по новой программе",
+ scene_title:"Автодром «Виражи»",scene_text:"Аксай-1А, 14/1 — пересечение Толе би и Момышулы",
+ st1:"лет обучаем водителей",st2:"филиалов в Алматы",st3:"учебных автомобилей разных марок",st4:"месяца — полный курс обучения",
+ f1t:"Собственный автодром",f1p:"Первые занятия — на закрытой площадке, без городского трафика.",
+ f2t:"Автотренажёрный класс",f2p:"Отрабатываете действия до того, как сесть за руль.",
+ f3t:"Теория по Zoom",f3p:"Можно учиться дистанционно и приезжать только на практику.",
+ pr_eyebrow:"Цены",pr_title:"Два понятных пакета",pr_lead:"В оба пакета входит полный теоретический курс. Разница — в количестве и формате практики.",
+ p1tag:"Автодром",p2tag:"Автодром + город",
+ p1a:"Полный курс теории",p1b:"5 практических занятий по 1,5 часа на автодроме",p1c:"Подготовка к экзамену в СпецЦОНе",
+ p2b:"5 занятий по 90 минут на автодроме",p2c:"5 занятий по 60 минут в городе",choose:"Выбрать пакет",
+ note1:"<b>−10%</b> при записи через сайт",note2:"Въезд на автодром оплачивается отдельно — <b>2 000 ₸</b>",note3:"Полный курс — <b>2,5 месяца</b>",
+ pa_eyebrow:"Как проходит обучение",pa_title:"Четыре шага до прав",pa_lead:"Вы всегда знаете, на каком этапе находитесь и что будет дальше.",
+ s1t:"Заявка",s1p:"Оставляете заявку или звоните в единый call-центр — подбираем филиал, язык и время.",
+ s2t:"Теория",s2p:"Утром, вечером, в выходные или онлайн через Zoom — как вам удобно.",
+ s3t:"Практика",s3p:"После теории — вождение на автодроме «Виражи», в пакете «Стандарт +» ещё и в городе.",
+ s4t:"Экзамен",s4p:"Сдаёте экзамены в СпецЦОНе по новой программе и получаете права.",
+ sc_eyebrow:"Расписание групп",sc_title:"Выберите удобное время",sc_lead:"Даты ближайшего старта в каждом филиале уточняйте в call-центре — подскажем ближайшую группу.",
+ t_ru:"Группы на русском",t_kz:"Группы на казахском",t_we:"Группы выходного дня",t_on:"Онлайн",
+ or:"или",time_ask:"Время уточняйте",start:"Ближайший старт",ask:"Узнать дату →",zoom:"Онлайн через Zoom",zoom_hint:"теория из любой точки",
+ br_eyebrow:"Филиалы",br_title:"Шесть адресов по городу",br_lead:"Учитесь рядом с домом или работой. Нажмите на адрес, чтобы открыть его на карте.",
+ ad_eyebrow:"Практика",ad_text:"Учебный автодром в мкр. Аксай-1А, 14/1, на пересечении улиц Толе би и Момышулы. Здесь проходят практические занятия после теоретического курса.",
+ ad_fee:"въезд на автодром, оплачивается отдельно",
+ rf_title:"Права есть, а навыка нет?",rf_text:"Практическое вождение для тех, кто давно не садился за руль:",
+ rf1:"интенсивное городское движение",rf2:"парковка",rf3:"движение задним ходом",rf4:"заезд в гараж",
+ bk_title:"Запишитесь сейчас",bk_text:"Заполните форму — она откроет WhatsApp с готовым сообщением. Отправьте его, и мы подберём ближайшую группу.",bk_call:"Единый call-центр",
+ fm_name:"Имя",fm_phone:"Телефон",fm_branch:"Филиал",fm_plan:"Пакет",fm_lang:"Язык обучения",fm_refresh:"Для водителей с правами",fm_ru:"Русский",fm_kz:"Казахский",
+ fm_send:"Отправить в WhatsApp",fm_note:"Данные не сохраняются на сайте — сообщение уходит напрямую в WhatsApp автошколы.",fm_err:"Укажите имя и телефон",
+ fq_eyebrow:"Вопросы",fq_title:"Коротко о главном",
+ q1:"Сколько длится обучение?",a1:"Полный курс занимает 2,5 месяца: сначала теория, затем практические занятия.",
+ q2:"Можно ли изучать теорию онлайн?",a2:"Да. Теорию ПДД можно проходить дистанционно через Zoom, а на практику приезжать на автодром.",
+ q3:"Есть ли группы на казахском языке?",a3:"Да, казахские группы набираются в филиалах на Аксай-1, Толе би 214А и Геологов 2/3.",
+ q4:"Где проходят практические занятия?",a4:"На учебном автодроме «Виражи» в мкр. Аксай-1А, 14/1 (Толе би / Момышулы). В пакете «Стандарт +» половина занятий проходит в городе.",
+ q5:"Что не входит в стоимость пакета?",a5:"Въезд на автодром оплачивается отдельно — 2 000 ₸.",
+ q6:"У меня уже есть права, но я боюсь ездить. Поможете?",a6:"Да, есть практическое вождение для тех, кто утратил навыки: город, парковка, задний ход, заезд в гараж.",
+ demo:"Демо-концепт нового сайта",
+ ticker:["Набор в группы идёт постоянно","Группы на русском и казахском","Теория по Zoom","Свой автодром «Виражи»","−10% при записи через сайт","Call-центр: 8 777 666 70 96"],
+ wa_hello:"Здравствуйте! Хочу записаться в автошколу.",wa_name:"Имя",wa_phone:"Телефон",wa_branch:"Филиал",wa_plan:"Пакет",wa_lang:"Язык",wa_disc:"Записываюсь через сайт (скидка 10%)."
+},
+kz:{
+ nav_prices:"Бағалар",nav_path:"Оқу барысы",nav_schedule:"Кесте",nav_branches:"Филиалдар",nav_faq:"Сұрақтар",
+ hero_eyebrow:"Алматыдағы автомектеп · 2008 жылдан бері",
+ hero_title:"Жүргізуші куәлігі <em>2,5 айда</em> — асықпай, күйзеліссіз",
+ hero_lead:"Теория — сыныпта немесе Zoom арқылы, тәжірибе — өзіміздің «Виражи» автодромында. Қала бойынша алты филиал, орыс және қазақ тіліндегі топтар.",
+ cta_book:"10% жеңілдікпен жазылу",cta_prices:"Бағаларды көру",
+ chip1:"Таңертең, кешке және демалыс күндері",chip2:"Zoom арқылы онлайн теория",chip3:"Арнайы ХҚКО-да жаңа бағдарлама бойынша емтихан",
+ scene_title:"«Виражи» автодромы",scene_text:"Ақсай-1А, 14/1 — Төле би мен Момышұлы қиылысы",
+ st1:"жыл жүргізуші дайындаймыз",st2:"Алматыдағы филиал",st3:"түрлі маркалы оқу көлігі",st4:"ай — толық оқу курсы",
+ f1t:"Өз автодромымыз",f1p:"Алғашқы сабақтар — қала көлігінсіз, жабық алаңда.",
+ f2t:"Автотренажер сыныбы",f2p:"Рөлге отырмас бұрын әрекеттерді машықтайсыз.",
+ f3t:"Zoom арқылы теория",f3p:"Қашықтан оқып, тек тәжірибеге келуге болады.",
+ pr_eyebrow:"Бағалар",pr_title:"Екі түсінікті пакет",pr_lead:"Екі пакетке де толық теория курсы кіреді. Айырмашылығы — тәжірибе сабақтарының саны мен түрінде.",
+ p1tag:"Автодром",p2tag:"Автодром + қала",
+ p1a:"Толық теория курсы",p1b:"Автодромда 1,5 сағаттан 5 тәжірибе сабағы",p1c:"Арнайы ХҚКО емтиханына дайындық",
+ p2b:"Автодромда 90 минуттан 5 сабақ",p2c:"Қалада 60 минуттан 5 сабақ",choose:"Пакетті таңдау",
+ note1:"Сайт арқылы жазылсаңыз — <b>−10%</b>",note2:"Автодромға кіру ақысы бөлек — <b>2 000 ₸</b>",note3:"Толық курс — <b>2,5 ай</b>",
+ pa_eyebrow:"Оқу барысы",pa_title:"Куәлікке дейін төрт қадам",pa_lead:"Қай кезеңде екеніңізді және алда не күтіп тұрғанын әрқашан білесіз.",
+ s1t:"Өтінім",s1p:"Өтінім қалдырасыз немесе бірыңғай call-орталыққа қоңырау шаласыз — филиал, тіл мен уақытты таңдап береміз.",
+ s2t:"Теория",s2p:"Таңертең, кешке, демалыс күндері немесе Zoom арқылы онлайн — өзіңізге ыңғайлы уақытта.",
+ s3t:"Тәжірибе",s3p:"Теориядан кейін — «Виражи» автодромында жүргізу, «Стандарт +» пакетінде қалада да.",
+ s4t:"Емтихан",s4p:"Арнайы ХҚКО-да жаңа бағдарлама бойынша емтихан тапсырып, куәлік аласыз.",
+ sc_eyebrow:"Топтар кестесі",sc_title:"Ыңғайлы уақытты таңдаңыз",sc_lead:"Әр филиалдағы жақын топтың басталу күнін call-орталықтан нақтылаңыз — ең жақын топты айтамыз.",
+ t_ru:"Орыс тіліндегі топтар",t_kz:"Қазақ тіліндегі топтар",t_we:"Демалыс күнгі топтар",t_on:"Онлайн",
+ or:"немесе",time_ask:"Уақытын нақтылаңыз",start:"Жақын топ",ask:"Күнін білу →",zoom:"Zoom арқылы онлайн",zoom_hint:"теория кез келген жерден",
+ br_eyebrow:"Филиалдар",br_title:"Қала бойынша алты мекенжай",br_lead:"Үйге не жұмысқа жақын жерде оқыңыз. Картада ашу үшін мекенжайды басыңыз.",
+ ad_eyebrow:"Тәжірибе",ad_text:"Оқу автодромы Ақсай-1А ш/а, 14/1, Төле би мен Момышұлы көшелерінің қиылысында. Теория курсынан кейінгі тәжірибе сабақтары осында өтеді.",
+ ad_fee:"автодромға кіру, ақысы бөлек төленеді",
+ rf_title:"Куәлік бар, бірақ дағды жоқ па?",rf_text:"Рөлге көптен бері отырмағандарға арналған тәжірибелік жүргізу:",
+ rf1:"қаладағы тығыз қозғалыс",rf2:"тұраққа қою",rf3:"артқа жүру",rf4:"гаражға кіру",
+ bk_title:"Қазір жазылыңыз",bk_text:"Форманы толтырыңыз — ол дайын хабарламасымен WhatsApp-ты ашады. Хабарламаны жіберсеңіз, ең жақын топты таңдап береміз.",bk_call:"Бірыңғай call-орталық",
+ fm_name:"Аты",fm_phone:"Телефон",fm_branch:"Филиал",fm_plan:"Пакет",fm_lang:"Оқу тілі",fm_refresh:"Куәлігі бар жүргізушілерге",fm_ru:"Орыс тілі",fm_kz:"Қазақ тілі",
+ fm_send:"WhatsApp-қа жіберу",fm_note:"Деректер сайтта сақталмайды — хабарлама тікелей автомектептің WhatsApp-ына жіберіледі.",fm_err:"Аты мен телефонды жазыңыз",
+ fq_eyebrow:"Сұрақтар",fq_title:"Ең бастысы қысқаша",
+ q1:"Оқу қанша уақытқа созылады?",a1:"Толық курс 2,5 ай: алдымен теория, содан кейін тәжірибе сабақтары.",
+ q2:"Теорияны онлайн оқуға бола ма?",a2:"Иә. ЖЕК теориясын Zoom арқылы қашықтан оқып, тәжірибеге автодромға келесіз.",
+ q3:"Қазақ тіліндегі топтар бар ма?",a3:"Иә, қазақ топтары Ақсай-1, Төле би 214А және Геологтар 2/3 филиалдарында жиналады.",
+ q4:"Тәжірибе сабақтары қайда өтеді?",a4:"«Виражи» оқу автодромында, Ақсай-1А ш/а, 14/1 (Төле би / Момышұлы). «Стандарт +» пакетінде сабақтардың жартысы қалада өтеді.",
+ q5:"Пакет бағасына не кірмейді?",a5:"Автодромға кіру ақысы бөлек төленеді — 2 000 ₸.",
+ q6:"Куәлігім бар, бірақ жүргізуге қорқамын. Көмектесесіздер ме?",a6:"Иә, дағдысын жоғалтқандарға тәжірибелік жүргізу бар: қала, тұраққа қою, артқа жүру, гаражға кіру.",
+ demo:"Жаңа сайттың демо-нұсқасы",
+ ticker:["Топтарға қабылдау үнемі жүреді","Орыс және қазақ тіліндегі топтар","Zoom арқылы теория","Өз автодромымыз «Виражи»","Сайт арқылы жазылсаңыз −10%","Call-орталық: 8 777 666 70 96"],
+ wa_hello:"Сәлеметсіз бе! Автомектепке жазылғым келеді.",wa_name:"Аты",wa_phone:"Телефон",wa_branch:"Филиал",wa_plan:"Пакет",wa_lang:"Тілі",wa_disc:"Сайт арқылы жазылып жатырмын (10% жеңілдік)."
+}};
+
+let LANG = "ru";
+let TAB = "ru";
+const $ = (s,el=document)=>el.querySelector(s);
+const $$ = (s,el=document)=>[...el.querySelectorAll(s)];
+const branchName = id => id==="zoom" ? T[LANG].zoom : BRANCHES.find(b=>b.id===id)[LANG];
+const branchHint = id => id==="zoom" ? T[LANG].zoom_hint : BRANCHES.find(b=>b.id===id)["hint_"+LANG];
+
+/* ================= I18N ================= */
+function applyLang(l){
+  LANG = l;
+  document.documentElement.lang = l==="kz" ? "kk" : "ru";
+  $$(".lang button").forEach(b=>b.classList.toggle("on",b.dataset.lang===l));
+  $$("[data-i18n]").forEach(el=>{const v=T[l][el.dataset.i18n]; if(v!==undefined) el.textContent=v;});
+  $$("[data-i18n-html]").forEach(el=>{const v=T[l][el.dataset.i18nHtml]; if(v!==undefined) el.innerHTML=v;});
+  renderTicker(); renderSchedule(); renderBranches(); renderSelect();
+  try{localStorage.setItem("amur_lang",l)}catch(e){}
+}
+function renderTicker(){
+  const items = T[LANG].ticker.map(t=>`<span>${t}</span>`).join("");
+  $("#ticker").innerHTML = items + items;
+}
+function renderSchedule(){
+  const L = T[LANG];
+  $("#sched").innerHTML = SCHED[TAB].map((s,i)=>{
+    const days = DAYS[LANG].map((d,k)=>`<i class="${s.days.includes(k)?"on":""}">${d}</i>`).join("");
+    const time = s.t.length ? s.t.map(t=>`<span>🕘 ${t}</span>`).join(`<span style="background:none;padding:7px 2px;color:var(--muted)">${L.or}</span>`) : `<span>🕘 ${L.time_ask}</span>`;
+    const msg = encodeURIComponent(`${L.wa_hello}\n${L.wa_branch}: ${branchName(s.b)}\n— ${L.start}?`);
+    return `<div class="slot" style="animation-delay:${i*60}ms">
+      <div><h3>${branchName(s.b)}</h3><small style="color:var(--muted)">${branchHint(s.b)}</small></div>
+      <div class="days">${days}</div>
+      <div class="meta">${time}</div>
+      <div class="start"><span>${L.start}</span><a href="https://wa.me/${WA}?text=${msg}" target="_blank" rel="noopener">${L.ask}</a></div>
+    </div>`;
+  }).join("");
+}
+function renderBranches(){
+  $("#blist").innerHTML = BRANCHES.map(b=>`
+    <a class="br reveal in" href="https://2gis.kz/almaty/search/${encodeURIComponent(b.q)}" target="_blank" rel="noopener">
+      <span><b>${b[LANG]}</b><small>${b["hint_"+LANG]}</small></span>
+      <span class="go">↗</span>
+    </a>`).join("");
+}
+function renderSelect(){
+  const cur = $("#fBranch").value;
+  $("#fBranch").innerHTML = BRANCHES.map(b=>`<option value="${b.id}">${b[LANG]} — ${b["hint_"+LANG]}</option>`).join("")
+    + `<option value="zoom">${T[LANG].zoom}</option>`;
+  if(cur) $("#fBranch").value = cur;
+}
+
+/* ================= UI ================= */
+$$(".lang button").forEach(b=>b.addEventListener("click",()=>applyLang(b.dataset.lang)));
+$$(".tab").forEach(t=>t.addEventListener("click",()=>{
+  TAB=t.dataset.tab; $$(".tab").forEach(x=>x.classList.toggle("on",x===t)); renderSchedule();
+}));
+$("#burger").addEventListener("click",()=>$("#menu").classList.toggle("open"));
+$$("#menu a").forEach(a=>a.addEventListener("click",()=>$("#menu").classList.remove("open")));
+window.addEventListener("scroll",()=>$("header").classList.toggle("scrolled",scrollY>30),{passive:true});
+$$("[data-plan]").forEach(a=>a.addEventListener("click",()=>{$("#fPlan").value=a.dataset.plan;}));
+
+$("#bookForm").addEventListener("submit",e=>{
+  e.preventDefault();
+  const f = e.target, L = T[LANG];
+  const name = f.name.value.trim(), phone = f.phone.value.trim();
+  if(!name || phone.replace(/\D/g,"").length<10){
+    const btn = f.querySelector("button");
+    const old = btn.innerHTML; btn.textContent = L.fm_err; btn.style.background="var(--red)";
+    setTimeout(()=>{btn.innerHTML=old;btn.style.background="";},1800); return;
+  }
+  const plan = f.plan.value==="refresh" ? L.fm_refresh : `«${f.plan.value}»`;
+  const lang = f.lang.value==="kz" ? L.fm_kz : L.fm_ru;
+  const text = `${L.wa_hello}\n${L.wa_name}: ${name}\n${L.wa_phone}: ${phone}\n${L.wa_branch}: ${branchName(f.branch.value)}\n${L.wa_plan}: ${plan}\n${L.wa_lang}: ${lang}\n${L.wa_disc}`;
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(text)}`,"_blank","noopener");
+});
+
+/* reveal + counters + path */
+const io = new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting) return;
+  e.target.classList.add("in");
+  if(e.target.id==="pathEl") e.target.classList.add("go");
+  $$("[data-count]",e.target).forEach(el=>{
+    if(el.dataset.done) return; el.dataset.done=1;
+    const to=+el.dataset.count, t0=performance.now();
+    const step=now=>{const p=Math.min(1,(now-t0)/1400);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(step);};
+    requestAnimationFrame(step);
+  });
+  io.unobserve(e.target);
+}),{threshold:.2});
+$$(".reveal, #pathEl").forEach(el=>io.observe(el));
+
+let saved="ru"; try{saved=localStorage.getItem("amur_lang")||"ru"}catch(e){}
+applyLang(saved);
+
+/* ================= 3D AUTODROM ================= */
+(function(){
+  const canvas = $("#scene");
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if(typeof THREE==="undefined"){ $(".scene-fallback").style.display="grid"; return; }
+  let renderer;
+  try{ renderer = new THREE.WebGLRenderer({canvas,antialias:true,alpha:true}); }
+  catch(e){ $(".scene-fallback").style.display="grid"; return; }
+  renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  renderer.outputEncoding = THREE.sRGBEncoding;
+
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(34,1,.1,100);
+  camera.position.set(0,10.5,15.5);
+  camera.lookAt(0,0,0);
+
+  scene.add(new THREE.HemisphereLight(0xfff4d6,0x1a1c22,.75));
+  const sun = new THREE.DirectionalLight(0xffffff,1.05);
+  sun.position.set(5,9,4); sun.castShadow=true;
+  sun.shadow.mapSize.set(1024,1024);
+  Object.assign(sun.shadow.camera,{left:-7,right:7,top:7,bottom:-7});
+  scene.add(sun);
+
+  const A=3.3, B=2.0, W=.85;           // track ellipse radii and width
+  const world = new THREE.Group(); scene.add(world);
+
+  // base platform
+  const base = new THREE.Mesh(new THREE.CylinderGeometry(5.2,5.4,.35,64),
+    new THREE.MeshStandardMaterial({color:0x23272e,roughness:.95}));
+  base.position.y=-.2; base.receiveShadow=true; world.add(base);
+  const grass = new THREE.Mesh(new THREE.CylinderGeometry(5.05,5.05,.02,64),
+    new THREE.MeshStandardMaterial({color:0x2c3a2a,roughness:1}));
+  grass.position.y=-.02; grass.receiveShadow=true; world.add(grass);
+
+  // track (ellipse ring)
+  const outer = new THREE.Shape(); outer.absellipse(0,0,A+W,B+W,0,Math.PI*2,false);
+  const hole = new THREE.Path(); hole.absellipse(0,0,A-W,B-W,0,Math.PI*2,true);
+  outer.holes.push(hole);
+  const track = new THREE.Mesh(new THREE.ShapeGeometry(outer,96),
+    new THREE.MeshStandardMaterial({color:0x17191d,roughness:.9}));
+  track.rotation.x=-Math.PI/2; track.position.y=0.005; track.receiveShadow=true; world.add(track);
+
+  // edge lines + dashed center
+  const edgeMat = new THREE.MeshStandardMaterial({color:0xeeeeee,roughness:.6});
+  const dashMat = new THREE.MeshStandardMaterial({color:0xffc20e,emissive:0x5a4300,roughness:.5});
+  const N=48;
+  for(let i=0;i<N;i++){
+    const t=i/N*Math.PI*2, x=A*Math.cos(t), z=B*Math.sin(t);
+    const ang=Math.atan2(-A*Math.sin(t),B*Math.cos(t));
+    const d=new THREE.Mesh(new THREE.BoxGeometry(.06,.012,.22),dashMat);
+    d.position.set(x,.02,z); d.rotation.y=ang; world.add(d);
+  }
+  [A+W-.06,A-W+.06].forEach((r,k)=>{
+    const rb = k===0 ? B+W-.06 : B-W+.06;
+    const pts=[]; for(let i=0;i<=128;i++){const t=i/128*Math.PI*2;pts.push(new THREE.Vector3(r*Math.cos(t),.015,rb*Math.sin(t)));}
+    const curve=new THREE.CatmullRomCurve3(pts,true);
+    const tube=new THREE.Mesh(new THREE.TubeGeometry(curve,160,.025,4,true),edgeMat);
+    world.add(tube);
+  });
+
+  // start/finish checkers
+  const chk = new THREE.Group();
+  for(let r=0;r<2;r++) for(let c=0;c<6;c++){
+    const s=new THREE.Mesh(new THREE.BoxGeometry(.27,.012,.14),
+      new THREE.MeshStandardMaterial({color:(r+c)%2?0x111111:0xffffff}));
+    s.position.set(A-W+.15+c*.28,.021,-.07+r*.14); chk.add(s);
+  }
+  world.add(chk);
+
+  // cones in infield (parking exercise)
+  const coneMat = new THREE.MeshStandardMaterial({color:0xff6a1a,roughness:.6});
+  const bandMat = new THREE.MeshStandardMaterial({color:0xffffff});
+  function cone(x,z){
+    const g=new THREE.Group();
+    const c=new THREE.Mesh(new THREE.ConeGeometry(.12,.34,16),coneMat); c.position.y=.17; c.castShadow=true;
+    const b=new THREE.Mesh(new THREE.CylinderGeometry(.075,.085,.05,16),bandMat); b.position.y=.2;
+    const p=new THREE.Mesh(new THREE.BoxGeometry(.28,.03,.28),coneMat); p.position.y=.015;
+    g.add(c,b,p); g.position.set(x,0,z); world.add(g);
+  }
+  [[-1.4,-.45],[-1.4,.45],[-.6,-.45],[-.6,.45],[.4,0],[1.2,0]].forEach(p=>cone(...p));
+
+  // parking box lines
+  const pm = new THREE.MeshStandardMaterial({color:0xffffff,roughness:.7});
+  [[-1.0,-.45,.9,.03],[-1.0,.45,.9,.03]].forEach(([x,z,w,d])=>{
+    const m=new THREE.Mesh(new THREE.BoxGeometry(w,.01,d),pm); m.position.set(x,.012,z); world.add(m);
+  });
+
+  // traffic light
+  const tl = new THREE.Group();
+  const pole = new THREE.Mesh(new THREE.CylinderGeometry(.04,.05,1.5,12),new THREE.MeshStandardMaterial({color:0x2a2d33,metalness:.4,roughness:.5}));
+  pole.position.y=.75; pole.castShadow=true; tl.add(pole);
+  const box = new THREE.Mesh(new THREE.BoxGeometry(.3,.78,.26),new THREE.MeshStandardMaterial({color:0x0e0f12,roughness:.6}));
+  box.position.y=1.7; box.castShadow=true; tl.add(box);
+  const lamp=(col,y)=>{const m=new THREE.MeshStandardMaterial({color:0x222222,emissive:col,emissiveIntensity:0});
+    const s=new THREE.Mesh(new THREE.SphereGeometry(.085,20,20),m); s.position.set(0,y,.12); tl.add(s); return m;};
+  const L_R=lamp(0xff3b30,1.95), L_Y=lamp(0xffc20e,1.7), L_G=lamp(0x22e06a,1.45);
+  const glow = new THREE.PointLight(0x22e06a,0,3); glow.position.set(0,1.7,.5); tl.add(glow);
+  tl.position.set(A+W+.35,0,-.55); tl.rotation.y=-Math.PI/2.4; world.add(tl);
+
+  // car
+  const car = new THREE.Group();
+  const paint = new THREE.MeshStandardMaterial({color:0xffc20e,metalness:.35,roughness:.35});
+  const glass = new THREE.MeshStandardMaterial({color:0x111a24,metalness:.6,roughness:.15});
+  const black = new THREE.MeshStandardMaterial({color:0x0c0c0c,roughness:.8});
+  const body=new THREE.Mesh(new THREE.BoxGeometry(.46,.16,.9),paint); body.position.y=.17; body.castShadow=true; car.add(body);
+  const cab=new THREE.Mesh(new THREE.BoxGeometry(.4,.15,.46),glass); cab.position.set(0,.32,-.04); cab.castShadow=true; car.add(cab);
+  const roof=new THREE.Mesh(new THREE.BoxGeometry(.38,.03,.36),paint); roof.position.set(0,.41,-.05); car.add(roof);
+  const sign=new THREE.Mesh(new THREE.BoxGeometry(.16,.1,.04),new THREE.MeshStandardMaterial({color:0xff3b30,emissive:0x550000}));
+  sign.position.set(0,.47,-.05); car.add(sign); // учебный «У» знак
+  const wheels=[];
+  [[-.24,.3],[.24,.3],[-.24,-.3],[.24,-.3]].forEach(([x,z])=>{
+    const w=new THREE.Mesh(new THREE.CylinderGeometry(.09,.09,.08,18),black);
+    w.rotation.z=Math.PI/2; w.position.set(x,.09,z); w.castShadow=true; car.add(w); wheels.push(w);
+  });
+  const hlMat=new THREE.MeshStandardMaterial({color:0xffffff,emissive:0xfff2c0,emissiveIntensity:1});
+  [-.15,.15].forEach(x=>{const h=new THREE.Mesh(new THREE.BoxGeometry(.08,.04,.02),hlMat);h.position.set(x,.2,.455);car.add(h);});
+  world.add(car);
+
+  // second car (ghost student)
+  const car2 = car.clone(); car2.traverse(o=>{ if(o.material===paint){ o.material=paint.clone(); o.material.color.set(0xf6f4ee);} });
+  world.add(car2);
+
+  // light cycle: green 3.2s, yellow .9s, red 2.2s, red+yellow .6s
+  const cycle=[["g",3.2],["y",.9],["r",2.2],["ry",.6]];
+  const total=cycle.reduce((s,c)=>s+c[1],0);
+  const dot=$("#lightDot"), txt=$("#lightText");
+  let lastState="";
+  function stateAt(time){let t=time%total;for(const [s,d] of cycle){if(t<d)return s;t-=d;}return "g";}
+
+  function resize(){
+    const r=canvas.parentElement.getBoundingClientRect();
+    renderer.setSize(r.width,r.height,false);
+    camera.aspect=r.width/r.height;
+    camera.position.set(0, r.width<500?11:10.5, r.width<500?16:15.5);
+    camera.lookAt(0,0,0);
+    camera.updateProjectionMatrix();
+  }
+  resize(); addEventListener("resize",resize);
+
+  let mx=0,my=0;
+  addEventListener("pointermove",e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;},{passive:true});
+
+  let visible=true;
+  new IntersectionObserver(es=>{visible=es[0].isIntersecting;}).observe(canvas);
+
+  let t1=0,t2=Math.PI, v1=.55, v2=.42, prev=performance.now(), clock=0;
+  function place(c,t){
+    const x=A*Math.cos(t), z=B*Math.sin(t);
+    const dx=-A*Math.sin(t), dz=B*Math.cos(t);
+    c.position.set(x,0,z); c.rotation.y=Math.atan2(dx,dz);
+  }
+  function frame(now){
+    requestAnimationFrame(frame);
+    if(!visible) { prev=now; return; }
+    const dt=Math.min(.05,(now-prev)/1000); prev=now;
+    clock+= reduce ? 0 : dt;
+    const st=stateAt(clock);
+    L_G.emissiveIntensity = st==="g"?2.4:0;
+    L_Y.emissiveIntensity = (st==="y"||st==="ry")?2.4:0;
+    L_R.emissiveIntensity = (st==="r"||st==="ry")?2.4:0;
+    glow.color.set(st==="g"?0x22e06a:st==="y"?0xffc20e:0xff3b30); glow.intensity=1.2;
+    if(st!==lastState){
+      lastState=st;
+      const map={g:["#22c55e","GO"],y:["#ffc20e","READY"],r:["#ff4b3e","STOP"],ry:["#ffc20e","READY"]};
+      dot.style.background=map[st][0]; dot.style.color=map[st][0]; txt.textContent=map[st][1];
+    }
+    const target = st==="g" ? 1 : st==="y" ? .45 : .08;
+    v1 += (target*.62 - v1)*Math.min(1,dt*2.2);
+    v2 += (target*.48 - v2)*Math.min(1,dt*1.8);
+    if(!reduce){ t1+=v1*dt; t2+=v2*dt; }
+    place(car,t1); place(car2,t2);
+    wheels.forEach(w=>w.rotation.x-=v1*dt*12);
+    world.rotation.y += ((mx*.35) - world.rotation.y)*.04;
+    camera.position.x += ((mx*1.2) - camera.position.x)*.03;
+    camera.position.y += (((window.innerWidth<500?11:10.5) - my*1.2) - camera.position.y)*.03;
+    camera.lookAt(0,0,0);
+    if(!reduce) world.position.y = Math.sin(now/1600)*.06;
+    renderer.render(scene,camera);
+  }
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
